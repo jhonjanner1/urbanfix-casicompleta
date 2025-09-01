@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reporte de Baches - Urban Fix</title>
+<link rel="stylesheet" href="/css/reportes.css" />
+</head>
+<body>
+<nav>
+  <div class="nav-container">
+    <div class="logo">
+      <img src="/images/logoUrban.png" alt="Logo Urban Fix" class="logo-img">
+      
+    </div>
+    <div class="logo">Urban Fix</div>
+    <div class="menu-toggle">
+     <img src="/images/logoUrban.png" alt="Logo Urban Fix" class="logo-img">
+      Urban Fix
+    </div>
+     <div class="nav-container">
+    
+    <ul><br><br>
+     
+      <li><a href="#reportar">Notificaciones</a></li>
+      <li><a href="#mis-reportes">Mis Reportes</a></li>
+      <li><a href="#informacion">Información</a></li>
+      
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <section id="inicio">
+    <h1>Bienvenido a Urban Fix</h1>
+    <p>Reporta baches en tu comunidad y ayuda a mejorar las vías de tu ciudad.</p>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <div class="carousel" aria-label="Galería de imágenes de baches">
+    <div class="carousel-track">
+      <img src="/images/foto1.jpg" alt="Bache en carretera" tabindex="0" />
+      <img src="/images/foto3.jpg" alt="Bache en zona urbana" tabindex="0" />
+      <img src="/images/foto4.jpg" alt="Carretera dañada" tabindex="0" />
+    </div>
+    <button class="carousel-btn prev" aria-label="Imagen anterior" tabindex="0">&#10094;</button>
+    <button class="carousel-btn next" aria-label="Imagen siguiente" tabindex="0">&#10095;</button>
+  </div>
+
+  <section id="reportar">
+    <h2>Reportar un Bache</h2>
+    <form id="formReporte" novalidate>
+      <div class="form-group">
+        <label for="foto">Foto del bache (obligatorio)</label>
+        <input type="file" id="foto" accept="image/*" required />
+        <div class="file-preview" id="foto-preview"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="video">Video del bache (obligatorio)</label>
+        <input type="file" id="video" accept="video/*" required />
+        <div class="file-preview" id="video-preview"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="fecha">Fecha del reporte</label>
+        <input type="date" id="fecha" required />
+        <div class="field-info">Solo se permiten fechas hasta el día de hoy</div>
+      </div>
+
+      <div class="form-group">
+        <label for="ubicacion">Ubicación (obligatorio)</label>
+        <input type="text" id="ubicacion" placeholder="Ejemplo: Calle 123 #45-67" required />
+        <button type="button" id="btnObtenerUbicacion">Obtener Ubicación GPS</button>
+        <div class="gps-status" id="gpsStatus"></div>
+        <div id="mapa-container" class="mapa-container">
+          <div id="mapa" class="mapa"></div>
+          <div class="mapa-instructions">Tu ubicación aparecerá aquí al usar el GPS</div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="descripcion">Descripción detallada</label>
+        <textarea id="descripcion" rows="4" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="estado">Estado del bache</label>
+        <select id="estado" required>
+          <option value="">Selecciona...</option>
+          <option value="Bajo">Bajo (Superficial)</option>
+          <option value="Medio">Medio (Moderado)</option>
+          <option value="Alto">Alto (Peligroso)</option>
+        </select>
+      </div>
+
+      
+      
+
+      <button type="submit" class="submit-btn">Enviar Reporte</button>
+    </form>
+    <div id="mensaje" role="alert" aria-live="polite"></div>
+  </section>
+
+  <section id="mis-reportes">
+    <h2>Mis Reportes</h2>
+    <div class="reports-container">
+      <div class="report-card">
+        <div class="report-header">
+          <h3>Reporte #001</h3>
+          <span class="status-badge pending">Pendiente</span>
+        </div>
+        <p><strong>Ubicación:</strong> Cra 45 #26-12</p>
+        <p><strong>Fecha:</strong> 15/08/2023</p>
+        <p><strong>Estado:</strong> Medio</p>
+      </div>
+      
+      <div class="report-card">
+        <div class="report-header">
+          <h3>Reporte #002</h3>
+          <span class="status-badge in-progress">En Proceso</span>
+        </div>
+        <p><strong>Ubicación:</strong> Cl 80 #45-23</p>
+        <p><strong>Fecha:</strong> 22/08/2023</p>
+        <p><strong>Estado:</strong> Alto</p>
+      </div>
+      
+      <div class="report-card">
+        <div class="report-header">
+          <h3>Reporte #003</h3>
+          <span class="status-badge resolved">Resuelto</span>
+        </div>
+        <p><strong>Ubicación:</strong> Av. Siempre Viva #742</p>
+        <p><strong>Fecha:</strong> 05/09/2023</p>
+        <p><strong>Estado:</strong> Bajo</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="informacion">
+    <h2>Información</h2>
+    <div class="info-cards">
+      <div class="info-card">
+        <div class="info-icon">📋</div>
+        <h3>Proceso de Reporte</h3>
+        <p>Reporta el bache con fotos y ubicación exacta. Nuestro equipo revisará y categorizará el reporte.</p>
+      </div>
+      
+      <div class="info-card">
+        <div class="info-icon">🔧</div>
+        <h3>Proceso de Reparación</h3>
+        <p>Priorizamos los baches según su peligrosidad y coordinamos con las autoridades locales.</p>
+      </div>
+      
+      <div class="info-card">
+        <div class="info-icon">⏱️</div>
+        <h3>Tiempos de Respuesta</h3>
+        <p>Baches peligrosos: 24-48h. Baches moderados: 3-5 días. Baches leves: 1-2 semanas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <p><strong>Email:</strong> contacto@urbanfix.com</p>
+        <p><strong>Teléfono:</strong> +57 300 1234567</p>
+        <p><strong>Dirección:</strong> Calle 123 #45-67, Ciudad</p>
+        <div class="social-links">
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Twitter</a>
+          <a href="#" class="social-link">Instagram</a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>Envíanos un mensaje</h3>
+        <form>
+          <input type="text" placeholder="Nombre" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Mensaje" rows="4" required></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Modal Bienvenida -->
+<div id="modalBienvenida" class="modal">
+  <div class="modal-content">
+    <button class="close-btn" aria-label="Cerrar bienvenida">&times;</button>
+    <div class="welcome-logo">Urban Fix</div>
+    <h1>Bienvenido a la Plataforma de Reporte de Baches</h1>
+    <p>Gracias por ayudar a mejorar tu comunidad. <br> Haz clic en la X para comenzar a reportar.</p>
+    <div class="welcome-illustration">🛣️</div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>Urban Fix</h3>
+      <p>Plataforma de reporte ciudadano para mejorar nuestras vías.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Enlaces Rápidos</h3>
+      <a href="/index.html">Inicio</a>
+      <a href="#reportar">Reportar Bache</a>
+      <a href="#mis-reportes">Mis Reportes</a>
+    </div>
+    <div class="footer-section">
+      <h3>Legal</h3>
+      <a href="#">Términos y Condiciones</a>
+      <a href="#">Política de Privacidad</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2023 Urban Fix - Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<!-- Incluir Leaflet para mapas -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="/js/reportes.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registro de sesión</title>
+  <link rel="stylesheet" href="/css/register.css" />
+</head>
+<body>
+  <main class="container">
+    <form class="card" id="registroForm" autocomplete="on" novalidate>
+      <h1 class="title">Registro de cuenta</h1>
+      <p class="subtitle">Rellena los datos para crear tu cuenta</p>
+      <div class="grid">
+        <label class="field">
+          <span>Nombre</span>
+          <input type="text" name="nombre" placeholder="Tu nombre" required maxlength="40" />
+        </label>
+        <label class="field">
+          <span>Apellido</span>
+          <input type="text" name="apellido" placeholder="Tu apellido" required maxlength="40" />
+        </label>
+        <label class="field">
+          <span>Número de documento</span>
+          <input type="text" name="documento" placeholder="12345678" pattern="[0-9]{6,15}" required />
+          <small class="hint">Solo números (6-15 dígitos)</small>
+        </label>
+        <label class="field">
+          <span>Correo electrónico</span>
+          <input type="email" name="correo" placeholder="tucorreo@ejemplo.com" required />
+        </label>
+        <label class="field">
+          <span>Teléfono</span>
+          <input type="tel" name="telefono" placeholder="+57 300 000 0000" pattern="^\+?[0-9\s\-]{7,20}$" required />
+          <small class="hint">Incluye prefijo si aplica (ej. +57)</small>
+        </label>
+        <label class="field password-field">
+          <span>Crear contraseña</span>
+          <div class="password-wrapper">
+            <input id="password" type="password" name="password" placeholder="Mín. 8 caracteres" minlength="8" required />
+            <button type="button" class="show-pass" id="togglePass" aria-label="Mostrar contraseña">👁️</button>
+          </div>
+          <small class="hint">Al menos 8 caracteres.</small>
+        </label>
+      </div>
+
+      
+      <div class="actions">
+        <button type="submit" class="btn primary">Registrarse</button>
+      
+      </div>
+      <p class="foot">¿Ya tienes cuenta? <a href="/src/login.html">Iniciar sesión</a></p>
+    </form>
+  </main>
+
+  <script src="/js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Urban Fix - Inicio</title>
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav>
+    <div class="nav-container">
+      <div class="logo">
+        <img src="/images/logoUrban.png" alt="Logo Urban Fix" class="logo-img">
+        Urban Fix
+      </div>
+      <div class="menu-toggle">
+        <span></span>
+      </div>
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/proyectos">Proyectos</a></li>
+        <li><a href="/resenas">Reseñas</a></li>
+        <li><a href="/login">Inicia Sesión</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="inicio">
+    <marquee behavior="scroll" direction="left" scrollamount="6">
+      <br>
+      <br>
+      <br>
+      <h1 style="font-size:30px;">BIENVENIDO A URBAN FIX</h1>
+    </marquee>
+
+    <p class="intro-text">Reporta baches y huecos y ayuda a mejorar las vías de tu localidad</p>
+
+    <!-- BLOQUES DE ACCIÓN -->
+    <section id="reportes" style="text-align: center;">
+      <div class="bloque">
+        <a href="/login" class="btn">Ver Reportes</a>
+        <p class="texto">Consulta las novedades de los daños de tu localidad</p>
+        <img src="/images/foto2.jpeg" alt="Daño en la vía" class="img-reporte">
+      </div>
+
+      <div class="bloque">
+        <a href="/login" class="btn">Generar Reporte</a>
+        <p class="texto">Repórtanos el daño que encontraste en tu localidad</p>
+        <img src="/images/foto8.png" alt="Otro daño en la vía" class="img-reporte">
+      </div>
+    </section>
+
+    <!-- BLOQUE DE REPORTES -->
+    <div class="reportes-container">
+      <!-- Reporte Aprobado -->
+      <div class="report-card">
+        <img src="/images/foto1.jpg" alt="Bache en la vía">
+        <div class="report-content">
+          <h3 class="report-title">Bache</h3>
+          <span class="status-badge aprobado">Aprobado</span>
+          <p>Bache entre la Calle 12a y Carrera 20b en el barrio Los Olivos.</p>
+          <small>📍 Chapinero, Bogotá</small><br>
+          <small>Reportado: 15/04/2025</small><br>
+          <small>✅ Verificado por IDU</small><br>
+          <small>Validado por Líder de la Junta Comunal</small><br><br>
+          <a href="/proyecto/1" class="btn-proyecto">Ver Proyecto</a>
+        </div>
+      </div>
+
+      <!-- Reporte En proceso -->
+      <div class="report-card">
+        <img src="/images/foto1.jpg" alt="Bache en la vía">
+        <div class="report-content">
+          <h3 class="report-title">Bache</h3>
+          <span class="status-badge proceso">En proceso</span>
+          <p>Bache entre la Calle 12a y Carrera 20b en el barrio Los Olivos.</p>
+          <small>📍 Chapinero, Bogotá</small><br>
+          <small>Reportado: 15/04/2025</small><br>
+          <small>✅ Verificado por IDU</small><br>
+          <small>Validado por Líder de la Junta Comunal</small><br><br>
+          <a href="/proyecto/2" class="btn-proyecto">Ver Proyecto</a>
+        </div>
+      </div>
+
+      <!-- Reporte En espera -->
+      <div class="report-card">
+        <img src="/images/foto4.jpg" alt="Bache en la vía">
+        <div class="report-content">
+          <h3 class="report-title">Bache</h3>
+          <span class="status-badge espera">En espera</span>
+          <p>Bache entre la Calle 12a y Carrera 20b en el barrio Los Olivos.</p>
+          <small>📍 Chapinero, Bogotá</small><br>
+          <small>Reportado: 15/04/2025</small><br>
+          <small>⚠️ En revisión</small><br><br>
+          <a href="/proyecto/3" class="btn-proyecto">Ver Proyecto</a>
+        </div>
+      </div>
+
+      <!-- Reporte Rechazado -->
+      <div class="report-card">
+        <img src="/images/foto1.jpg" alt="Bache en la vía">
+        <div class="report-content">
+          <h3 class="report-title">Bache</h3>
+          <span class="status-badge rechazado">Rechazado</span>
+          <p>Bache entre la Calle 12a y Carrera 20b en el barrio Los Olivos.</p>
+          <small>📍 Chapinero, Bogotá</small><br>
+          <small>Reportado: 15/04/2025</small><br>
+          <small>❌ No cumple requisitos</small><br><br>
+          <a href="/proyecto/4" class="btn-proyecto">Ver Proyecto</a>
+        </div>
+      </div>
+
+      <!-- Reporte Resuelto -->
+      <div class="report-card">
+        <img src="/images/foto1.jpg" alt="Bache en la vía">
+        <div class="report-content">
+          <h3 class="report-title">Bache</h3>
+          <span class="status-badge resuelto">Resuelto</span>
+          <p>Bache reparado en la Calle 12a y Carrera 20b en el barrio Los Olivos ✅</p>
+          <small>📍 Chapinero, Bogotá</small><br>
+          <small>Reportado: 15/04/2025</small><br>
+          <small>🚧 Reparación finalizada</small><br><br>
+          <a href="/proyecto/5" class="btn-proyecto">Ver Proyecto</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- INFORMACIÓN -->
+    <section id="informacion">
+      <h2>Información</h2>
+      <div class="info-cards">
+        <div class="info-card">
+          <div class="info-icon">📋</div>
+          <h3>Proceso de Reporte</h3>
+          <p>Reporta cualquier problema con fotos y ubicación exacta.</p>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon">🤝</div>
+          <h3>Colaboración Ciudadana</h3>
+          <p>Tu reporte ayuda a tu comunidad y a las autoridades locales.</p>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon">🚀</div>
+          <h3>Respuesta Rápida</h3>
+          <p>Priorizamos los problemas más urgentes para atenderlos cuanto antes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <p><strong>Email:</strong> contacto@urbanfix.com</p>
+          <p><strong>Teléfono:</strong> +57 300 1234567</p>
+          <p><strong>Dirección:</strong> Calle 123 #45-67, Ciudad</p>
+          <div class="social-links">
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">Twitter</a>
+            <a href="#" class="social-link">Instagram</a>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Envíanos un mensaje</h3>
+          <form>
+            <input type="text" placeholder="Nombre" required />
+            <input type="email" placeholder="Email" required />
+            <textarea placeholder="Mensaje" rows="4" required></textarea>
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Urban Fix</h3>
+          <p>Plataforma de reporte ciudadano para mejorar nuestras ciudades.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Enlaces Rápidos</h3>
+          <a href="/">Inicio</a>
+          <a href="/login">Inicia Sesión</a>
+          <a href="/register">Reportar Problema</a>
+        </div>
+        <div class="footer-section">
+          <h3>Legal</h3>
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Política de Privacidad</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2023 Urban Fix - Todos los derechos reservados</p>
+      </div>
+    </footer>
+    <a href="/reportes.html">reportes</a>
+    <!-- JS -->
+    <script src="/js/index.js"></script>
+  </section>
+</body>
+</html>

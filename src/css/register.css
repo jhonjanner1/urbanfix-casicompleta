@@ -1,0 +1,140 @@
+/* Fondo general */
+body {
+background-color: #000;
+color: #fff;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+}
+/* Contenedor centrado */
+.container {
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+/* Tarjeta del formulario */
+.card {
+background-color: #111;
+padding: 2rem;
+border-radius: 10px;
+width: 100%;
+max-width: 500px;
+box-shadow: 0 0 15px rgba(255, 255, 0, 0.3);
+}
+/* Títulos */
+.title {
+color: yellow;
+margin-bottom: 0.5rem;
+}
+.subtitle {
+font-size: 0.9rem;
+color: #ccc;
+margin-bottom: 1.5rem;
+
+}
+/* Campos del formulario */
+.field {
+display: flex;
+flex-direction: column;
+margin-bottom: 1rem;
+}
+.field span {
+margin-bottom: 0.3rem;
+}
+input {
+padding: 0.5rem;
+border: 2px solid #333;
+border-radius: 5px;
+background-color: #222;
+color: #fff;
+outline: none;
+transition: border-color 0.3s, background-color 0.3s;
+}
+input:focus {
+border-color: yellow;
+}
+/* Cuando el input está lleno */
+input.filled {
+border-color: yellow;
+background-color: #333;
+}
+/* Mensajes pequeños */
+.hint {
+font-size: 0.75rem;
+color: #999;
+}
+/* Botón mostrar contraseña */
+.password-wrapper {
+display: flex;
+align-items: center;
+
+}
+.show-pass {
+background: none;
+border: none;
+cursor: pointer;
+margin-left: 5px;
+}
+/* Checkbox */
+.accept {
+display: flex;
+align-items: center;
+gap: 0.5rem;
+font-size: 0.9rem;
+margin: 1rem 0;
+}
+.accept a {
+color: yellow;
+text-decoration: underline;
+}
+/* Párrafo fechas */
+.agreement {
+font-size: 0.9rem;
+color: #ccc;
+margin-bottom: 1rem;
+}
+.agreement strong {
+color: yellow;
+}
+/* Botones */
+.actions {
+display: flex;
+gap: 1rem;
+}
+.btn {
+padding: 0.6rem 1rem;
+border-radius: 5px;
+
+cursor: pointer;
+border: none;
+font-weight: bold;
+}
+.btn.primary {
+background-color: yellow;
+color: black;
+}
+.btn.primary:hover {
+background-color: #ffea00;
+}
+.btn.ghost {
+background-color: transparent;
+border: 2px solid yellow;
+color: yellow;
+}
+.btn.ghost:hover {
+background-color: yellow;
+color: black;
+}
+/* Pie de formulario */
+.foot {
+text-align: center;
+margin-top: 1rem;
+}
+.foot a {
+color: yellow;
+text-decoration: none;
+}
+.foot a:hover {
+text-decoration: underline;
+}
